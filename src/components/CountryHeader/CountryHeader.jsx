@@ -3,13 +3,15 @@ import './CountryHeader.css';
 
 const CountryHeader = ({ name, officialName, flag, coatOfArms }) => {
   const [loadingArms, setLoadingArms] = useState(true);
+
   return (
     <section className="header">
       <h1>{name}</h1>
       {name !== officialName && <h2>{officialName}</h2>}
       <div className="header__images">
         <div className="header__flag">
-          <img src={flag} alt={`Flaga ${name}`} />
+          {/* Zabezpieczenie */}
+          {flag && <img src={flag} alt={`Flaga ${name}`} />}
         </div>
 
         {coatOfArms && (

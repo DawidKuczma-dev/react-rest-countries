@@ -14,11 +14,12 @@ const CountryAdditional = ({ unMember, independent, status, startOfWeek }) => {
       </div>
       <div>
         <strong>Status: </strong>
-        {status === 'officially-assigned'
+        {/* Zmiana nazwy z 'officially-assigned' na 'official' */}
+        {status === 'official'
           ? 'Oficjalnie uznany kraj'
           : status
-          ? 'Terytorium nieoficjalne lub specjalne'
-          : 'Brak danych'}
+            ? 'Terytorium nieoficjalne lub specjalne'
+            : 'Brak danych'}
       </div>
       <div>
         <strong>Dzień rozpoczęcia tygodnia: </strong>

@@ -9,7 +9,9 @@ const CountryCard = ({ id, flag, name, region, capital }) => {
 
   return (
     <div className="country-card" onClick={handleClick}>
-      <img src={flag} alt={`Flaga ${name}`} className="country-flag" />
+      {/* Zabezpieczenie: renderujemy img tylko jeśli flag nie jest puste */}
+      {flag && <img src={flag} alt={`Flaga ${name}`} className="country-flag" />}
+
       <div></div>
       <h3 className="country-name">{name}</h3>
       <div className="country-info">

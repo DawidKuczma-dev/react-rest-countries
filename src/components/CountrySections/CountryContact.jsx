@@ -1,15 +1,14 @@
 import './CountrySections.css';
 
-const CountryContact = ({ root, suffixes, tld, postalCode }) => {
+// Usunąłem suffixes z propsów
+const CountryContact = ({ root, tld, postalCode }) => {
   return (
     <section className="contact">
       <h3>Informacje kontaktowe</h3>
-      {root && suffixes.length > 0 && (
+      {root && (
         <div>
           <strong>Kod telefoniczny: </strong>
           {root}
-          {suffixes[0]}
-          {suffixes.length > 1 && ` (wszystkich jest ${suffixes.length})`}
         </div>
       )}
       <div>
